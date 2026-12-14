@@ -1,0 +1,6 @@
+name = "Supabase"
+description = "Supabase's official remote MCP server — inspect Postgres schemas, run SQL, manage migrations, logs, and Edge Functions."
+
+[transport]
+kind = "http"
+url = "https://mcp.supabase.com/mcp"
