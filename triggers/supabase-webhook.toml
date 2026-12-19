@@ -1,0 +1,12 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Supabase Database Webhook deliveries, verifies a shared secret header in constant time, emits supabase.<schema>.<table>.<type> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "supabase-webhook.ts"
+
+[extra]
+webhook_secret_env = "SUPABASE_WEBHOOK_SECRET"
+secret_header = "x-webhook-secret"
+agent = ""
+events = "*"
+emit_events = "true"
